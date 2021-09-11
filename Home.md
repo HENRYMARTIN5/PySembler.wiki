@@ -1,2 +1,2 @@
 # Welcome to the PySembler wiki!
-### Table of Contents:
+Here you can find all the official documentation for PySembler, as well as the docs for ASMPY.
